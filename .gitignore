@@ -1,0 +1,10 @@
+# Build outputs and local data
+/morse-code-translator
+/test_*
+/playlist-early
+*.o
+*.exe
+*.dSYM/
+.vs/
+.vscode/
+.DS_Store
